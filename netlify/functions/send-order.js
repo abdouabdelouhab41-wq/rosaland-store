@@ -32,7 +32,7 @@ exports.handler = async function (event) {
 
     const token = process.env.TELEGRAM_BOT_TOKEN;
 
-    const chatId = "6228482821";
+    const chatId = "627560336";
 
     if (!token) {
       return {
